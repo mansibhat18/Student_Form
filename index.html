@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Form</title>
+    <style>
+      body {
+        margin: 0;
+        background: #fde3dc;
+        font-family: Arial;
+      }
+
+      form {
+        width: 700px;
+        background: #fde3dc;
+        margin: 40px auto;
+        padding: 20px;
+        border: 1px solid #ccc;
+      }
+
+      h1 {
+        text-align: center;
+      }
+
+      table {
+        width: 100%;
+        border-spacing: 12px;
+      }
+
+      td {
+        font-size: 16px;
+      }
+
+      input,
+      select {
+        padding: 6px;
+        width: 250px;
+      }
+
+      button {
+        padding: 8px 20px;
+        background: #f7f3f3;
+        border: 1px solid #999;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <form>
+      <h1>Student Registration Form</h1>
+      <p><b>Fill in this form to Register</b></p>
+      <p>
+        <tr>
+          <td>Student Name:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</td>
+          <td>
+            <input type="name" placeholder="First Name" required />
+            -
+            <input type="surname" placeholder="Last Name" required />
+          </td>
+        </tr>
+        <br />
+        <br />
+
+        <label for="input-1"
+          >Father's Name:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</label
+        >
+        <input
+          type="name"
+          placeholder="Enter Your Father Name"
+          size="25"
+          required
+          id="input-1"
+        />
+        <br />
+        <br />
+
+        <label for="input-2">Student Email ID:&nbsp;&nbsp; </label>
+        <input
+          type="email"
+          placeholder="Enter Your Email"
+          id="input-2"
+          required
+        />
+        <br />
+        <br />
+
+        <label for="input-3"
+          >Date Of Birth:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</label
+        >
+        <input type="date" id="input-3" required />
+        <br />
+        <br />
+
+        <label for="input-4"
+          >Mobile
+          No.:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</label
+        >
+        <input
+          type="text"
+          placeholder="Enter Mobile Number"
+          id="input-4"
+          required
+        />
+        <br />
+        <br />
+
+        <label for="input-5"
+          >Set Username:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        </label>
+        <input type="text" placeholder="Set Username" id="input-5" required />
+        <br />
+        <br />
+
+        <label for="input-6"
+          >Set Password:&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        </label>
+        <input type="text" placeholder="Set Password" id="input-6" required />
+        <br />
+        <br />
+
+        <textarea
+        name=""
+        id=""
+        placeholder="Enter Your Address"
+        cols="30"
+        rows="5"
+      ></textarea>
+
+        <p>Select Your Gender</p>
+      <input type="radio" id="male-input" value="male" name="gender" />
+      <label for="male-input">Male</label>
+      <br />
+
+      <input type="radio" id="female-input" value="Female" name="gender" />
+      <label for="female-input">Female</label>
+      <br />
+
+      <input type="radio" id="others-input" value="others" name="gender" />
+      <label for="others-input">Others</label>
+      <br />
+      <br />
+
+
+        <label for="input-6">Select Course: &nbsp; &nbsp; &nbsp;</label>
+        <select>
+          <option value="Course">Course</option>
+          <option value="Full Stack java">Full StacK Java</option>
+          <option value="Software Testing">Software Testing</option>
+          <option value="Data Science">Data Science</option>
+        </select>
+        <br />
+        <br />
+
+        <a href="login.html">Register Here</a>
+      </p>
+    </form>
+  </body>
+</html>
